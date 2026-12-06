@@ -1,0 +1,2 @@
+CREATE DATABASE organ_donation_system;
+USE organ_donation_system;

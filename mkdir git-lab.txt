@@ -1,0 +1,11 @@
+mkdir git_lab
+cd git-lab
+
+git init
+
+git config --global user.name "RAGINI27R"
+git config --global user.email "ragini2006r27@gmail.com"
+
+git config --global user.name
+git config --global user.email
+
